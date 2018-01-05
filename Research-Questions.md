@@ -6,7 +6,9 @@ Use Lapse Rate physics in earth surface models
 
 Draft Experimental Design.
 Test 1: Use DREAM to optimize model with constant lapse rates within range [3-7 C] + 7 other parameters
+
 Test 2: Use DREAM optimized 7 parameters with daily spatially variable lapse rates
+
 Test 3: Use DREAM to optimize model with 7 parameters and daily spatially variable lapse rates
 
 Analysis
