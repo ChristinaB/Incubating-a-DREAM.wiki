@@ -1,9 +1,44 @@
 Welcome to the Incubating-a-DREAM wiki!
 
-Vision 
+# Vision 
+Sparcity of temporal data in high elevations is a hurdle for every water resources researcher investigating hydrologic processes in watersheds with greater than 1000 m rise in elevation.  Temperature is interpolated to high elevations from low elevation measurements as a lapse rate (C/km), are correlated to precipitation (rain or snow) and short and long wave radiation.  Across the continental United States, an annual average temperature lapse rate of 6.5 C/km is commonly used; in the Pacific Northwest, where clear-sky assumptions do not hold, an annual average temperature lapse rate of 4.8 C/km has been reported (Minder et al, 2012).  Although annual average constant lapse rates are representative for the long term average hydrologic response, the sensitivity and importance of sub-daily, sub-watershed distributed mountain microclimatology and atmospheric mechanisms that control temperature lapse rates for capturing atmospheric river, rain on snow, and snowmelt driven flood events is not well understood. Interpolated and gridded shorter time scale lapse rates (e. g., daily) based on low elevation weather observations (COOP stations) are generated at continental scales with no local control on lapse rate assumptions. We need to understand the tradeoff between capturing long term watershed behavior (annual or monthly average) and short term events dependent on high elevation atmospheric interactions (with limited observations).
+To address this problem we plan to develop a process to update gridded hydrometerology climate forcings at a watershed scale using local datasets, interpolating across elevation ranges based on theoretical and empirical relationships (e.g. Unsworth and Monteith, 1975). We will use data collected beginning with 2015 by the researchers from the UW Watershed Dynamics Research Group and the Nooksack Indian Tribe. The temperature observation field campaign is across a North Fork Nooksack transect of Mt. Baker (600-1800 elevation range). These results show that 3hr time series of lapse rates vary +/- 5 C/km from an 4.8 C/km annual average based on precipitation (or clouds indicated by relative humidity. Our proposed methods are to use Dakota software (Adams et al, 2015), and a multi-objective optimization algorithm (DREAM; Vrugt, 2016) to calibrate a Landlab (Hobley et al, 2017) Hydrometeorology component that uses low elevation observations (following Livneh et al, 2015) and physics-based lapse rates to match high elevation atmospheric model (WRF; Henn et al., 2017; Currier, 2016; Currier et al., 2017) monthly averages, from a cloud computing environment (e.g. HydroShare).  The feasibility of our proposed process is supported by the fact that our team and projects (PREEVENTS, Landlab, HydroShare) are published authors in each field of expertise; during this incubator we will combine existing utilities to address this problem. 
 
-Objective
+# Objectives
+In our improved process, any researcher with Python coding skills will be able to efficiently generate updating hydrometeorology forcings using local datasets, locally validated assumptions, anywhere in the world, for any time period of interest. We propose a 4-step research plan:
+Aim 1 will be to conduct the data wrangling for observed and modeled hydrometeorology time series. Long term climate stations and WRF gridded hydrometeology (Salathe et al., 2014) will be used to assess the lapse rates between the low elevation observations and the long term physics based monthly averages at high elevations.
+Aim 2 will be to develop a Landlab component that can flexibly reproduce a grid of interpolated hydrometeorology variables. This will include using empirical and theoretical relationships to derive high elevation correlations between precipitation, temperature and radiation using observations at lower elevations.
+Aim 3 will use DREAM multiobjective optimization in Dakota to calibrate empirical parameters.  This will generate a gridded time series of hydromet variables that match WRF long term averages, updated to near real time, and with correlations that can be used to generate long time series (1915-2099) based on corrections to existing gridded datasets (Livneh et al., 2013;  MACA: Abatzoglou and Brown, 2012). 
+Aim 4 will be to execute the process in a cloud environment.  The Consortium of Universities Allied for Hydrologic Science (CUAHSI) has a docker image of the software environment needed for us to use the proposed tools. We propose to work with UW Cloud Computing to launch the process from HydroShare, using a dockerized image on a commercial cloud platform to compare the costs and benefits between using CyberGIS (currently used), Azure and Amazon Web Services.
+The proposed project will establish a process that will overcome current limitations in continental and global scale hydrometeorology datasets to provide greater control over the use of local datasets and microclimatology to improve interpolation of hydrometeorology across data sparse mountain watersheds. The open source Landlab component and use of multi-objective optimization will provide a valuable resource for the wider scientific community struggling to select which climate forcing dataset is best for representing local watershed scale processes - from high mountain Asia, to South America cordillera, and to the North Cascades in the Pacific Northwest.	
 
-Success Criteria
+# Success Criteria
 
-Deliverables
+Reduce Q residuals using DREAM
+Test lapse rate sensitivity and optimization
+Completed experimental design for a target audience and focused study
+
+# Deliverable Timeline
+
+Week 1-2 Refine Narrative and Milestone Diagram
+Week 2-4 Build Landlab Component, Run DREAM for existing DHSVM in Skagit watershed
+Week 5-6 Refine code and strategize around obstacles
+Week 7-8  DREAM with more experiments
+Week 9-10 Draft Paper, Prepare Code and Data for Publication
+
+References
+Abatzoglou J.T. and Brown T.J. "A comparison of statistical downscaling methods suited for wildfire applications " International Journal of Climatology (2012),doi: 10.1002/joc.2312. Full Article 
+Adams, B.M., Bauman, L.E., Bohnhoff, W.J., Dalbey, K.R., Ebeida, M.S., Eddy, J.P., Eldred, M.S., Hough, P.D., Hu, K.T., Jakeman,  J.D., Stephens, J.A., Swiler, L.P., Vigil, D.M., and Wildey, T.M., "Dakota, A Multilevel Parallel Object-Oriented Framework for Design Optimization, Parameter Estimation, Uncertainty Quantification, and Sensitivity Analysis: Version 6.0 User’s Manual," Sandia Technical Report SAND2014-4633, July 2014. Updated November 2015 (Version 6.3).
+Currier, W. R., 2016: An independent evaluation of frozen precipitation from the WRF model and PRISM in the Olympic Mountains for WY 2015 and 2016. Master’s thesis, Department of Civil and Environmental Engineering, University of Washington, 58 pp., https://digital.lib.washington.edu/researchworks/handle/1773/38604.
+Currier, W.R., T. Thorson, and J.D. Lundquist, 2017: Independent Evaluation of Frozen Precipitation from WRF and PRISM in the Olympic Mountains. J. Hydrometeor., 18,2681–2703, https://doi.org/10.1175/JHM-D-17-0026.1 Supplemental information related to this paper is available at the Journals Online website: https://doi.org/10.1175/JHM-D-17-0026.s1.
+Henn et al. 2017, interactive and downloadable maps on the differences between precip datasets in the western U.S.: at http://dx.doi.org/10.1016/j.jhydrol.2017.03.008.
+Hobley, D. E. J., Adams, J. M., Nudurupati, S. S., Hutton, E. W. H., Gasparini, N. M., Istanbulluoglu, E., and Tucker, G. E. 2017, Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics, Earth Surf. Dynam., 5, 21-46, https://doi.org/10.5194/esurf-5-21-2017, 2017.
+Livneh, B., Bohn, T., Pierce, D., Munoz-Arriola, F., Nijssen, B., Vose, R., Cayan, D., and L. Brekke. 2015 "A spatially comprehensive, hydrometeorological data set for Mexico, the U.S., and Southern Canada 1950–2013." Scientific Data 2: 150042.
+Salathé, E.P., A.F. Hamlet, C.F. Mass, S. Lee, M. Stumbaugh, and R. Steed, 2014: Estimates of Twenty-First-Century Flood Risk in the Pacific Northwest Based on Regional Climate Model Simulations. J. Hydrometeor., 15, 1881–1899, https://doi.org/10.1175/JHM-D-13-0137.1
+Unsworth, M.H. and J.L. Monteith, 1975, Long-wave radiation at the ground, Quart. J.R. Met. Soc, 101, pp. 13-24.
+Vrugt, J.A. , 2016, Markov chain Monte Carlo simulation using the DREAM software package: Theory, concepts, and MATLAB Implementation, Environmental Modelling & Software, 75, 273-316, doi:10.1016/j.envsoft.2015.08.013.
+ 
+            	
+ 
+ 
+ 
