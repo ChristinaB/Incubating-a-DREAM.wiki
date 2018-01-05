@@ -22,6 +22,7 @@ This project establishes a process to overcome current limitations in continenta
 
 Reduce Q residuals using DREAM
 Test lapse rate sensitivity and optimization
+
 Completed experimental design for a target audience and focused study
 
 # Deliverable Timeline
