@@ -18,3 +18,10 @@ We used DREAM multiobjective optimization in Dakota to calibrate empirical param
 # Cloud environment
 Steps 1-3 were executed in a cloud environment.  The Consortium of Universities Allied for Hydrologic Science (CUAHSI) has a docker image of the software environment needed for us to use the proposed tools. We propose to work with UW Cloud Computing to launch the process from HydroShare, using a dockerized image on a commercial cloud platform to compare the costs and benefits between using CyberGIS (currently used), Azure and Amazon Web Services.
 
+
+# Experimental Design
+
+Reduce streamflow (Q) residuals using DREAM
+Test lapse rate (T, P) sensitivity and optimization
+Target audience - flood and sediment modelers working in mountain watersheds for disaster prediction
+Focused study - peak events, 3hrly model timestep
