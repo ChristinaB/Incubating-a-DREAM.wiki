@@ -25,3 +25,10 @@ Reduce streamflow (Q) residuals using DREAM
 Test lapse rate (T, P) sensitivity and optimization
 Target audience - flood and sediment modelers working in mountain watersheds for disaster prediction
 Focused study - peak events, 3hrly model timestep
+
+Test 1: Use DREAM to optimize model with constant lapse rates within range [3-7 C] + 7 other parameters
+
+Test 2: Use DREAM optimized 7 parameters with daily spatially variable lapse rates
+
+Test 3: Use DREAM to optimize model with 7 parameters and daily spatially variable lapse rates
+
