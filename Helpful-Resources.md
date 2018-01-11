@@ -6,4 +6,4 @@
 
 [HydroShare JupyterHub Github Repository](https://github.com/hydroshare/hydroshare-jupyterhub/issues)
 
-([DREAM model Description](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.706.2880&rep=rep1&type=pdf))
+[DREAM model Description](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.706.2880&rep=rep1&type=pdf)
