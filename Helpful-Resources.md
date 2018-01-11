@@ -8,4 +8,4 @@
 
 [DREAM model Description](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.706.2880&rep=rep1&type=pdf)
 
-[DAKOTA Reference DREAM] (https://dakota.sandia.gov/sites/default/files/docs/6.0/html-ref/method-bayes_calibration-dream.html)
+[DAKOTA Reference DREAM](https://dakota.sandia.gov/sites/default/files/docs/6.0/html-ref/method-bayes_calibration-dream.html)
