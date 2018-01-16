@@ -10,6 +10,9 @@ Henn et al. 2017, interactive and downloadable maps on the differences between p
 
 Hobley, D. E. J., Adams, J. M., Nudurupati, S. S., Hutton, E. W. H., Gasparini, N. M., Istanbulluoglu, E., and Tucker, G. E. 2017, Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics, Earth Surf. Dynam., 5, 21-46, https://doi.org/10.5194/esurf-5-21-2017, 2017.
 
+Laloy, E., and J. A. Vrugt (2012), High-dimensional posterior exploration of hydrologic models using multiple-try
+DREAM(ZS) and high-performance computing, Water Resour. Res., 48, W01526, doi:10.1029/2011WR010608.
+
 Livneh, B., Bohn, T., Pierce, D., Munoz-Arriola, F., Nijssen, B., Vose, R., Cayan, D., and L. Brekke. 2015 "A spatially comprehensive, hydrometeorological data set for Mexico, the U.S., and Southern Canada 1950–2013." Scientific Data 2: 150042. 
 
 Salathé, E.P., A.F. Hamlet, C.F. Mass, S. Lee, M. Stumbaugh, and R. Steed, 2014: Estimates of Twenty-First-Century Flood Risk in the Pacific Northwest Based on Regional Climate Model Simulations. J. Hydrometeor., 15, 1881–1899, https://doi.org/10.1175/JHM-D-13-0137.1 
