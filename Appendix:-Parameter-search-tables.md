@@ -11,17 +11,19 @@ Here's what we can learn from their work: "While ranges remained wide for many p
 If most parameter ranges remain wide, we can use their work to assert that most DHSVM parameters are NOT that sensitive, and focus our study on those that are.  Further, their 53 do not include climate lapse rates in the analysis.  For Shiv's test runs, I propose four possible searches based on physical processes: climate, soils, vegetation, and ALL.
 
 1. Explore only climate sensitivity with 3 parameters
-Benchmark	Min	Max
-1	Temperature Lapse Rate	-0.0048	-0.0025	-0.008
-2	Precipitation Lapse Rate	0.0006	0.0001	0.001
-3	Precipitation Multiplier	0.00001	0.000005	0.00003
+| ParamID | parameter name             | Benchmark | Min      | Max     |
+|---------|----------------------------|-----------|----------|---------|
+| 1       | Temperature Lapse Rate     | -0.0048   | -0.0025  | -0.008  |
+| 2       | Precipitation Lapse Rate   | 0.0006    | 0.0001   | 0.001   |
+| 3       | Precipitation Multiplier   | 0.00001   | 0.000005 | 0.00003 |
 
 2. Explore only soil sensitivity with two soil types that cover most of the area - Loam (61) and Sandy Loam (62) with 4 parameters and deriving related parameters from the values for Lateral conductivity as follows: 
-parameter name	Benchmark	Min	Max
-1	Lateral Conductivity 61	0.0017	0.00001	0.01
-2	Exponential Decrease 61	0.5	0.25	2.5
-3	Lateral Conductivity 62	0.00017	0.00001	0.01
-4	Exponential Decrease 62	0.5	0.25	2.5
+| ParamID | parameter name           | Benchmark | Min     | Max  |
+|---------|--------------------------|-----------|---------|------|
+| 1       | Lateral Conductivity 61  | 0.0017    | 0.00001 | 0.01 |
+| 2       | Exponential Decrease 61  | 0.5       | 0.25    | 2.5  |
+| 3       | Lateral Conductivity 62  | 0.00017   | 0.00001 | 0.01 |
+| 4       | Exponential Decrease 62  | 0.5       | 0.25    | 2.5  |
 
 Related variables
 Maximum Infiltration 61=Lateral Conductivity 61*10
@@ -31,10 +33,11 @@ Vertical Conductivity 62=Lateral Conductivity 62/10 (for three layers, same valu
 
 3.  Explore only vegetation sensitivity
 with three sensitive parameters (from Kelleher) and related variable links to the optimized parameters as follows: 
-parameter name	Benchmark	Min	Max
-1	Maximum Resistance 9	3000	500	3000
-2	Minimum Resistance 9	250	150	300
-3	Overstory Monthly LAI 9	0.5	0.5	6
+| ParamID | parameter name             | Benchmark | Min | Max  |
+|---------|----------------------------|-----------|-----|------|
+| 1       | Maximum Resistance 9       | 3000      | 500 | 3000 |
+| 2       | Minimum Resistance 9       | 250       | 150 | 300  |
+| 3       | Overstory Monthly LAI    9 | 0.5       | 0.5 | 6    |
 Related variables
 Maximum Resistance 9	
 There are two variables, DREAM selects the first, the second is 0.75 the value of the first value
@@ -43,15 +46,15 @@ There are two variables, DREAM selects the first, the second is 0.75 the value o
 Overstory has 12 monthly values - #9 is evergreen forest, so just repeat the same parameter 12 times in the row. 
 
 4.  Optimize all 10 parameters from 1-3 above with same relationship rules as given above.
-
-parameter name	Benchmark	Min	Max
-1	Temperature Lapse Rate	-0.0048	-0.0025	-0.008
-2	Precipitation Lapse Rate	0.0006	0.0001	0.001
-3	Precipitation Multiplier	0.00001	0.000005	0.00003
-4	Lateral Conductivity 61	0.0017	0.00001	0.01
-5	Exponential Decrease 61	0.5	0.25	2.5
-6	Lateral Conductivity 62	0.00017	0.00001	0.01
-7	Exponential Decrease 62	0.5	0.25	2.5
-8	Maximum Resistance 9	3000	500	3000
-9	Minimum Resistance 9	250	150	300
-10	Overstory Monthly LAI 9	0.5	0.5	6
+| ParamID | parameter name             | Benchmark | Min      | Max     |
+|---------|----------------------------|-----------|----------|---------|
+| 1       | Temperature Lapse Rate     | -0.0048   | -0.0025  | -0.008  |
+| 2       | Precipitation Lapse Rate   | 0.0006    | 0.0001   | 0.001   |
+| 3       | Precipitation Multiplier   | 0.00001   | 0.000005 | 0.00003 |
+| 4       | Lateral Conductivity 61    | 0.0017    | 0.00001  | 0.01    |
+| 5       | Exponential Decrease 61    | 0.5       | 0.25     | 2.5     |
+| 6       | Lateral Conductivity 62    | 0.00017   | 0.00001  | 0.01    |
+| 7       | Exponential Decrease 62    | 0.5       | 0.25     | 2.5     |
+| 8       | Maximum Resistance 9       | 3000      | 500      | 3000    |
+| 9       | Minimum Resistance 9       | 250       | 150      | 300     |
+| 10      | Overstory Monthly LAI    9 | 0.5       | 0.5      | 6       |
