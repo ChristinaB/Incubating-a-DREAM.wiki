@@ -10,6 +10,10 @@ Henn et al. 2017, interactive and downloadable maps on the differences between p
 
 Hobley, D. E. J., Adams, J. M., Nudurupati, S. S., Hutton, E. W. H., Gasparini, N. M., Istanbulluoglu, E., and Tucker, G. E. 2017, Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics, Earth Surf. Dynam., 5, 21-46, https://doi.org/10.5194/esurf-5-21-2017, 2017.
 
+Kelleher, Christa & Mcglynn, Brian & Wagener, Thorsten. (2017). Characterizing and reducing equifinality by constraining a distributed catchment model with regional signatures, local observations, and process understanding. Hydrology and Earth System Sciences. 21. 3325-3352. 10.5194/hess-21-3325-2017. 
+
+Kelleher, C., Wagener, T., and McGlynn, B.: Model-based analysis of the influence of catchment properties on hydrologic partitioning across five mountain headwater subcatchments, Water Resour. Res., 51, 4109–4136, https://doi.org/10.1002/2014WR016147, 2015.
+
 Laloy, E., and J. A. Vrugt (2012), High-dimensional posterior exploration of hydrologic models using multiple-try
 DREAM(ZS) and high-performance computing, Water Resour. Res., 48, W01526, doi:10.1029/2011WR010608.
 
