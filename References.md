@@ -8,6 +8,10 @@ Currier, W. R., 2016: An independent evaluation of frozen precipitation from the
 Currier, W.R., T. Thorson, and J.D. Lundquist, 2017: Independent Evaluation of Frozen Precipitation from WRF and PRISM in the Olympic Mountains. J. Hydrometeor., 18,2681–2703, https://doi.org/10.1175/JHM-D-17-0026.1 Supplemental information related to this paper is available at the Journals Online website: https://doi.org/10.1175/JHM-D-17-0026.s1.
 Henn et al. 2017, interactive and downloadable maps on the differences between precip datasets in the western U.S.: at http://dx.doi.org/10.1016/j.jhydrol.2017.03.008.
 
+Francesca Pianosi, Keith Beven, Jim Freer, Jim W. Hall, Jonathan Rougier, David B. Stephenson, Thorsten Wagener,
+Sensitivity analysis of environmental models: A systematic review with practical workflow,
+Environmental Modelling & Software, Volume 79, 2016, Pages 214-232, ISSN 1364-8152, https://doi.org/10.1016/j.envsoft.2016.02.008.
+
 Hobley, D. E. J., Adams, J. M., Nudurupati, S. S., Hutton, E. W. H., Gasparini, N. M., Istanbulluoglu, E., and Tucker, G. E. 2017, Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics, Earth Surf. Dynam., 5, 21-46, https://doi.org/10.5194/esurf-5-21-2017, 2017.
 
 Kelleher, Christa & Mcglynn, Brian & Wagener, Thorsten. (2017). Characterizing and reducing equifinality by constraining a distributed catchment model with regional signatures, local observations, and process understanding. Hydrology and Earth System Sciences. 21. 3325-3352. 10.5194/hess-21-3325-2017. 
