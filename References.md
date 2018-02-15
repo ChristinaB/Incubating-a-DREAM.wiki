@@ -4,9 +4,12 @@ Currier, W. R. (2016) An independent evaluation of frozen precipitation from the
 
 Currier, W.R., T. Thorson, and J.D. Lundquist (2017) Independent Evaluation of Frozen Precipitation from WRF and PRISM in the Olympic Mountains. J. Hydrometeor., 18,2681–2703, https://doi.org/10.1175/JHM-D-17-0026.1 Supplemental information related to this paper is available at the Journals Online website: https://doi.org/10.1175/JHM-D-17-0026.s1.
 
+
 Henn, B., A.J. Newman, B. Livneh, C. Daly, J.D. Lundquist (2017) An assessment of differences in gridded precipitation datasets in complex terrain, Journal of Hydrology, Volume 556, 2018, Pages 1205-1219, ISSN 0022-1694, https://doi.org/10.1016/j.jhydrol.2017.03.008.
 
 Hobley, D. E. J., Adams, J. M., Nudurupati, S. S., Hutton, E. W. H., Gasparini, N. M., Istanbulluoglu, E., and Tucker, G. E. (2017), Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics, Earth Surf. Dynam., 5, 21-46, https://doi.org/10.5194/esurf-5-21-2017.
+
+Houska, T., Kraft, P., Chamorro-Chavez, A. and Breuer, L.: SPOTting Model Parameters Using a Ready-Made Python Package, PLoS ONE, 10(12), e0145180, doi:10.1371/journal.pone.0145180, 2015
 
 Jakeman,  J.D., J.A. Stephens, L.P. Swiler, D.M. Vigil, and T.M. Wildey (2014) "Dakota, A Multilevel Parallel Object-Oriented Framework for Design Optimization, Parameter Estimation, Uncertainty Quantification, and Sensitivity Analysis: Version 6.0 User’s Manual," Sandia Technical Report SAND2014-4633. Updated November 2015 (Version 6.3).
 
