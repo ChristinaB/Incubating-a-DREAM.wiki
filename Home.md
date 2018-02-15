@@ -4,6 +4,6 @@ Visit this Prezi Presentation for [Visuals and Figures](https://prezi.com/view/X
 
 Paper Title Ideas:
 * High performance computing for exploratory earth surface modeling
-* Using optimization of in model decision making
+* Using optimization for model diagnosis and improvement decision making
 * Impact of lapse rate assumptions on model predictions of mountain flood events
-* Eating Bananas in high dimensional parameter space
+* Peeling off Bananas in high dimensional parameter space 
