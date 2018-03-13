@@ -22,6 +22,8 @@ DREAM(ZS) and high-performance computing, Water Resour. Res., 48, W01526, doi:10
 
 Livneh, B., Bohn, T., Pierce, D., Munoz-Arriola, F., Nijssen, B., Vose, R., Cayan, D., and L. Brekke (2015), "A spatially comprehensive, hydrometeorological data set for Mexico, the U.S., and Southern Canada 1950–2013." Scientific Data 2: 150042. 
 
+McRae, G.J., J.W. Tilden and J.H. Seinfeld (1982). Global sensitivity analysis—a computational implementation of the Fourier Amplitude Sensitivity Test (FAST). Computers & Chemical Engineering, 6, 15–25.
+
 Pianosi, F., K. Beven, J. Freer, J.W. Hall, J. Rougier, D.B. Stephenson, T. Wagener (2016)
 Sensitivity analysis of environmental models: A systematic review with practical workflow,
 Environmental Modelling & Software, Volume 79, 2016, Pages 214-232, ISSN 1364-8152, https://doi.org/10.1016/j.envsoft.2016.02.008.
